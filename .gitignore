@@ -1,0 +1,6 @@
+test/birim_testleri
+test/takip_simulasyonu
+test/entegrasyon_testi
+__pycache__/
+Debug/
+Release/
